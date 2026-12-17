@@ -8,6 +8,6 @@ def solve(A, x):
     for row in A:
         dot =sum(a * b for a,b in zip(row,x))
         result.append(dot)
-    if any(len(x) !=len(row) for row in A):
+    if any(len(x) != len(row) for row in A):
         raise ValueError("Not Supported data")
     return np.array(result)
